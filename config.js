@@ -14,5 +14,5 @@ window.LOVE_CONFIG = {
     {q:'Why are you so cute?',a:'I think I caught it from you.'},
     {q:'What do you want to say today?',a:'Thank you for always being there. I’m really happy to have you around.'}
   ],
-  letter: '\n\nFalling in love with you was not planned, but it turned out to be the most beautiful thing. I see truth in your intentions and purity in your soul. I sometimes wonder what i did to deserve you, to deserve your love. Not a single day goes by where i don’t think about you. I never thought i could feel so loved by someone, to have someone feel like home. Thank you, Meraki.\n\nKandi'
+  letter: '\n\nFalling in love with you was not planned, but it turned out to be the most beautiful thing. I see truth in your intentions and purity in your soul. I sometimes wonder what i did to deserve you, to deserve your love. Not a single day goes by where i don’t think about you. I never thought i could feel so loved by someone, to have someone feel like home. Thank you, Meraki.\n\n\n\n\n\n\n\nKandi'
 };

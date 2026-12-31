@@ -14,12 +14,12 @@ window.LOVE_CONFIG = {
     {q:'Why are you so cute?',a:'I think I caught it from you.'},
     {q:'What do you want to say today?',a:'Thank you for always being there. I’m really happy to have you around.'}
   ],
-  letter: 'Falling in love with you was not planned, but it turned out to be the most beautiful thing. I see truth in your intentions and purity in your soul. I sometimes wonder what I did to deserve you, to deserve your love. Not a single day goes by where I don’t think about you. I never thought I could feel so loved by someone, to have someone feel like home. Thank you, Meraki.\n\nKandi'
+  letter: 'Falling in love with you was not planned, but it turned out to be the most beautiful thing. I see truth in your intentions and purity in your soul. I sometimes wonder what I did to deserve you, to deserve your love. Not a single day goes by where I don’t think about you. I never thought I could feel so loved by someone, to have someone feel like home. Thank you, Meraki.\n\n\u2063Kandi'
 };
 
 // Penutup surat. SIGN harus sama persis dengan baris terakhir di letter.
 (function () {
-  const SIGN = 'Kandi';
+  const SIGN = '\u2063Kandi'; // \u2063 = penanda tak terlihat, cuma ada di surat
 
   const css = `
   @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
@@ -55,7 +55,7 @@ window.LOVE_CONFIG = {
         '<span class="sig-line"><i>♡</i></span>' +
         '<br><span class="sig-name"></span>' +
         '<svg class="sig-stroke" viewBox="0 0 170 22"><path pathLength="100" d="M5 12C45 20 70 2 82 8c10 6-8 16-6 6 3-14 25-8 9 3 25-3 50-5 80-11"/></svg>';
-      wrap.querySelector('.sig-name').textContent = SIGN;
+      wrap.querySelector('.sig-name').textContent = SIGN.slice(1);
 
       node.nodeValue = node.nodeValue.slice(0, node.nodeValue.lastIndexOf(SIGN)).trimEnd();
       node.parentNode.insertBefore(wrap, node.nextSibling);
